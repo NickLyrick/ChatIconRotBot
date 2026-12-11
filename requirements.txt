@@ -4,5 +4,5 @@ pytz==2026.6
 wikipedia==1.4.0
 python-dateutil==4.0.0
 pyYAML==6.0.4
-SQLAlchemy[asyncio]==2.1.9
+SQLAlchemy[asyncio]==2.1.10
 asyncpg==0.32.0
