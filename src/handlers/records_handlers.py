@@ -52,6 +52,7 @@ async def check_permissions(message: types.Message) -> bool:
             f"Ошибка: \n"
             f"{formatting.Pre(e)}.as_html()"
         )
+        return False
 
 
 @records_router.message(F.photo, my_filters.platinum_check)
