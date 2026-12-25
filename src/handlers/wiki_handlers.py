@@ -48,7 +48,8 @@ async def games_info(message: types.Message, request: Request):
         links_list.append(url)
 
     if len(links_list) == 0:
-        return await message.reply("Информация не найдена")
+        await message.reply("Информация не найдена")
+        return
 
     content = formatting.as_list(
         formatting.as_numbered_section(formatting.Bold("Список ссылок:"), *links_list)
